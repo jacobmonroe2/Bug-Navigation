@@ -10,3 +10,9 @@ sim/out/
 
 # Packaged copies
 *.zip
+
+# macOS
+.DS_Store
+
+# Old unzipped copy
+/Bug-Navigation/
